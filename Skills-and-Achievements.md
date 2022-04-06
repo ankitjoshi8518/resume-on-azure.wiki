@@ -1,6 +1,6 @@
 Highly Proficient on:
-- Trying to automate processes and individual tasks using available tools: PowerShell, Azure Automation, Power Automate workflows
-- Windows servers - inbuilt roles: DHCP, DNS, SMTP Relay, IIS, NPS, upgrade, troubleshooting: event viewer, nslookup, telnet, tracert, route, powershell cmdlets, wireshark
+- Automating processes and individual tasks using available tools: PowerShell, Azure Automation, Power Automate workflows
+- Windows servers - inbuilt roles: DHCP, DNS, SMTP Relay, IIS, NPS, upgrade, troubleshooting: event viewer, nslookup, telnet, tracert, powershell cmdlets, wireshark
 - Active Directory and Azure AD - setting up new DC, demoting DC, upgrading DC, manage replication issues, group policies, managing AD objects through powershell, Implemented conditional access control, implementing SSO with third party apps, configuring passwordless authentication, 
 - Office 365 Administration - syncing Directory to Azure AD, Migrate on prem mailboxes - PST migration and Hybrid, Managing SharePoint sites, migrating file shares on sharepoint, setting up exchange connectors, Automate manual processes using Power Automate, using Microsoft lists to improve productivity and collaboration
 - Networking - planning, implementing and securing networks, Implementing 802.1x Auth, NAC, using API and PowerShell to change settings on multiple networks
